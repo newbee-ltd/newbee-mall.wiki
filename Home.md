@@ -1,3 +1,5 @@
+新蜂商城线上预览地址：[http://mall.newbee.ltd](http://mall.newbee.ltd)，账号可自行注册。
+
 ## newbee-mall 开源项目重要节点
 
 #### 2020.10 优化迭代
